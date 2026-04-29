@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tiro Esportivo IPSC</string>
+
+    <!-- ===== STRINGS ORIGINAIS IPSC (PRESERVADAS) ===== -->
+    <!-- Títulos das Telas -->
+    <string name="titulo_main">TIRO ESPORTIVO IPSC</string>
+    <string name="titulo_criar_competicao">CRIAR NOVA COMPETIÇÃO</string>
+    <string name="titulo_cadastrar_atleta">CADASTRAR ATLETA</string>
+    <string name="titulo_pontuacao">INSERIR PONTUAÇÃO</string>
+    <string name="titulo_ranking">RANKING</string>
+
+    <!-- Botões Principais -->
+    <string name="btn_criar_competicao">CRIAR COMPETIÇÃO</string>
+    <string name="btn_cadastrar_atleta">CADASTRAR ATLETA</string>
+    <string name="btn_pontuacao">INSERIR PONTUAÇÃO</string>
+    <string name="btn_ranking">VER RANKING</string>
+
+    <!-- Botões Genéricos -->
+    <string name="btn_salvar">SALVAR</string>
+    <string name="btn_voltar">VOLTAR</string>
+    <string name="btn_calcular">CALCULAR</string>
+    <string name="btn_cancelar">CANCELAR</string>
+    <string name="btn_ok">OK</string>
+
+    <!-- Seleções -->
+    <string name="btn_selecionar_competicao">SELECIONAR COMPETIÇÃO</string>
+    <string name="btn_selecionar_atleta">SELECIONAR ATLETA</string>
+    <string name="btn_selecionar_modalidade">SELECIONAR MODALIDADE</string>
+
+    <!-- Campos de Formulário -->
+    <string name="hint_nome_competicao">Nome da Competição</string>
+    <string name="hint_local_competicao">Local da Competição</string>
+    <string name="hint_nome_atleta">Nome Completo</string>
+    <string name="hint_cpf">CPF</string>
+    <string name="hint_telefone">Telefone</string>
+    <string name="hint_sigma">SIGMA</string>
+    <string name="hint_cr">CR</string>
+    <string name="hint_numero_serie">Número de Série</string>
+    <string name="hint_modelo">Modelo da Arma</string>
+    <string name="hint_tempo">Tempo (segundos)</string>
+
+    <!-- Seções -->
+    <string name="secao_modalidades">MODALIDADES:</string>
+    <string name="secao_dados_pessoais">DADOS PESSOAIS:</string>
+    <string name="secao_dados_arma">DADOS DA ARMA:</string>
+    <string name="secao_targets">TARGETS (ALVOS):</string>
+    <string name="secao_metais">METAIS:</string>
+    <string name="secao_penalidades">PENALIDADES:</string>
+    <string name="secao_tempo">TEMPO:</string>
+
+    <!-- Targets e Pontuação -->
+    <string name="target_a">A (5pts)</string>
+    <string name="target_c">C (3pts)</string>
+    <string name="target_d">D (1pt)</string>
+    <string name="metais_acertados">Metais Acertados (máx. 10)</string>
+    <string name="penalidade_misses">Misses</string>
+    <string name="penalidade_no_shoots">No Shoots</string>
+    <string name="penalidade_extras">Extras</string>
+
+    <!-- Mensagens de Sucesso -->
+    <string name="msg_competicao_criada">Competição criada com sucesso!</string>
+    <string name="msg_atleta_cadastrado">Atleta cadastrado com sucesso!</string>
+    <string name="msg_pontuacao_salva">Pontuação salva com sucesso!</string>
+
+    <!-- Mensagens de Erro -->
+    <string name="msg_erro_nome_obrigatorio">Nome é obrigatório</string>
+    <string name="msg_erro_cpf_invalido">CPF inválido</string>
+    <string name="msg_erro_selecionar_competicao">Selecione uma competição</string>
+    <string name="msg_erro_selecionar_atleta">Selecione um atleta</string>
+    <string name="msg_erro_selecionar_modalidade">Selecione uma modalidade</string>
+    <string name="msg_erro_tempo_zero">Tempo deve ser maior que zero</string>
+    <string name="msg_nenhuma_competicao">Nenhuma competição encontrada. Crie uma primeiro!</string>
+    <string name="msg_nenhum_atleta">Nenhum atleta encontrado para esta competição</string>
+    <string name="msg_selecionar_modalidades">Selecione pelo menos uma modalidade</string>
+    <string name="msg_ranking_vazio">Nenhum ranking disponível.\nSelecione uma competição.</string>
+
+    <!-- Diálogos -->
+    <string name="dialog_selecionar_competicao">Selecionar Competição</string>
+    <string name="dialog_selecionar_atleta">Selecionar Atleta</string>
+    <string name="dialog_selecionar_modalidade">Selecionar Modalidade</string>
+
+    <!-- Resultado -->
+    <string name="resultado_pontos">Pontos: %d</string>
+    <string name="resultado_fator">Fator: %s</string>
+
+    <!-- Outros -->
+    <string name="versao_app">Versão 1.0 - Sistema completo de gerenciamento</string>
+    <string name="carregando">Carregando...</string>
+
+    <!-- ===== NOVAS STRINGS PARA SISTEMA UNIFICADO ===== -->
+
+    <!-- Main Activity Unificada -->
+    <string name="titulo_principal">TIRO ESPORTIVO MANAGER</string>
+    <string name="subtitulo_principal">Sistema Unificado de Gerenciamento</string>
+    <string name="estatisticas_gerais">ESTATÍSTICAS GERAIS</string>
+    <string name="ipsc">IPSC</string>
+    <string name="idsc">IDSC</string>
+    <string name="duelos">Duelos</string>
+    <string name="atletas">Atletas</string>
+
+    <!-- IPSC e IDSC Completos -->
+    <string name="ipsc_completo">International Practical Shooting Confederation</string>
+    <string name="idsc_completo">International Defensive Shooting Confederation</string>
+
+    <!-- Navegação -->
+    <string name="criar_competicao">Criar Competição</string>
+    <string name="listar_competicoes">Listar Competições</string>
+    <string name="cadastrar_atleta">Cadastrar Atleta</string>
+    <string name="listar_atletas">Listar Atletas</string>
+    <string name="inserir_pontuacao">Inserir Pontuação</string>
+    <string name="ver_ranking">Ver Ranking</string>
+
+    <!-- ===== STRINGS CHAVEAMENTO (NOVAS) ===== -->
+
+    <!-- Títulos Chaveamento -->
+    <string name="chaveamento_duelo">CHAVEAMENTO DE DUELO</string>
+    <string name="sistema_eliminacao">Sistema de Eliminação com Sorteio Automático</string>
+    <string name="novo_torneio">+ NOVO TORNEIO</string>
+    <string name="criar_torneio">Criar Torneio</string>
+    <string name="criar_torneio_sortear">CRIAR TORNEIO E SORTEAR</string>
+    <string name="nome_torneio">Nome do Torneio</string>
+    <string name="modalidade">Modalidade</string>
+    <string name="inserir_resultado">INSERIR RESULTADO</string>
+    <string name="calcular_resultado">CALCULAR RESULTADO</string>
+    <string name="salvar_resultado">SALVAR RESULTADO</string>
+
+    <!-- Fases do Torneio -->
+    <string name="primeira_rodada">1ª Rodada</string>
+    <string name="repescagem">Repescagem</string>
+    <string name="quartas">Quartas de Final</string>
+    <string name="semifinal">Semifinal</string>
+    <string name="fase_final">Final</string>
+    <string name="terceiro_lugar">Disputa de 3º Lugar</string>
+
+    <!-- Status do Torneio -->
+    <string name="criado">Criado</string>
+    <string name="em_andamento">Em Andamento</string>
+    <string name="finalizado">Finalizado</string>
+    <string name="pendente">Pendente</string>
+
+    <!-- Tipos de Eliminação -->
+    <string name="eliminacao_simples">Eliminação Simples</string>
+    <string name="com_repescagem">Com Repescagem</string>
+    <string name="eliminacao_dupla">Eliminação Dupla</string>
+
+    <!-- Estatísticas Chaveamento -->
+    <string name="total">Total</string>
+    <string name="finalizados">Finalizados</string>
+    <string name="participantes">Participantes</string>
+    <string name="atletas_selecionados">Atletas selecionados: %d</string>
+    <string name="selecione_atletas">Selecione os atletas (mínimo 4):</string>
+    <string name="data_format">Data: %s</string>
+    <string name="atletas_count">%d atletas</string>
+    <string name="participantes_ativos">Participantes: %d ativos / %d total</string>
+    <string name="proximo_duelo">Próximo: %s vs %s</string>
+
+    <!-- Duelos -->
+    <string name="versus">VS</string>
+    <string name="vencedor">VENCEDOR: %s</string>
+    <string name="detalhes">Detalhes:</string>
+    <string name="atleta_pontuacao">%s: %s (%ss)</string>
+    <string name="observacao_repescagem">Confronto de Repescagem: BYE vs Melhor Perdedor</string>
+
+    <!-- Formulários Chaveamento -->
+    <string name="pontos">Pontos</string>
+    <string name="tempo_segundos">Tempo (segundos)</string>
+    <string name="penalidades">Penalidades (segundos)</string>
+    <string name="tempo_total">Tempo Total (segundos)</string>
+    <string name="pontos_ipsc_hint">Pontos (A=5, C=3, D=1, M=0, NS=-10)</string>
+    <string name="tempo_hint">Ex: 12.34</string>
+    <string name="pontos_hint">Ex: 45</string>
+    <string name="penalidades_hint">Ex: 5.0</string>
+
+    <!-- Validações e Erros Chaveamento -->
+    <string name="erro_nome_torneio">Nome do torneio deve ter entre 3 e 50 caracteres</string>
+    <string name="erro_modalidade_invalida">Modalidade deve ser IPSC ou IDSC</string>
+    <string name="erro_minimo_atletas">Selecione pelo menos 4 atletas</string>
+    <string name="erro_maximo_atletas">Máximo de 64 atletas permitido</string>
+    <string name="erro_valores_invalidos">Valores inválidos. Use apenas números</string>
+    <string name="erro_pontuacao_invalida">Valores de pontuação inválidos</string>
+    <string name="erro_empate">Empate detectado. Verifique os valores inseridos</string>
+    <string name="erro_duelo_nao_encontrado">Duelo não encontrado</string>
+    <string name="erro_torneio_nao_encontrado">Torneio não encontrado</string>
+    <string name="erro_atletas_nao_encontrados">Alguns atletas não foram encontrados</string>
+    <string name="preencha_todos_campos">Preencha todos os campos</string>
+    <string name="preencha_campos_antes_salvar">Preencha todos os campos antes de salvar</string>
+
+    <!-- Mensagens de Sucesso Chaveamento -->
+    <string name="sorteio_realizado">SORTEIO REALIZADO!</string>
+    <string name="torneio_criado_sucesso">Torneio \'%s\' criado com sucesso!\n%d atletas participando.</string>
+    <string name="atleta_bye">%s pegou BYE e aguardará o melhor perdedor!</string>
+    <string name="melhor_perdedor">%s foi o MELHOR PERDEDOR e enfrentará %s!</string>
+    <string name="resultado_salvo_sucesso">Resultado salvo com sucesso!</string>
+    <string name="torneio_finalizado_sucesso">Torneio finalizado com sucesso!</string>
+    <string name="torneio_deletado_sucesso">Torneio deletado com sucesso</string>
+
+    <!-- Confirmações -->
+    <string name="confirmar">Confirmar</string>
+    <string name="confirmar_resultado">Confirmar Resultado</string>
+    <string name="confirmar_resultado_msg">Tem certeza que deseja salvar este resultado? Esta ação não pode ser desfeita.</string>
+    <string name="confirmar_deletar_torneio">Tem certeza que deseja deletar este torneio? Todos os dados serão perdidos.</string>
+
+    <!-- Resultados IPSC -->
+    <string name="resultado_ipsc">RESULTADO IPSC:</string>
+    <string name="fator">Fator: %s</string>
+    <string name="pontos_tempo">Pontos: %s\nTempo: %ss</string>
+
+    <!-- Resultados IDSC -->
+    <string name="resultado_idsc">RESULTADO IDSC:</string>
+    <string name="tempo_base">Tempo Base: %ss</string>
+    <string name="penalidades_segundos">Penalidades: +%ss</string>
+    <string name="tempo_total_segundos">Tempo Total: %ss</string>
+
+    <!-- Informações Gerais -->
+    <string name="telefone">Tel: %s</string>
+    <string name="telefone_nao_informado">Não informado</string>
+    <string name="atleta_desconhecido">Atleta Desconhecido</string>
+    <string name="erro_carregamento">Erro no carregamento</string>
+    <string name="erro">Erro</string>
+    <string name="sucesso">Sucesso</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="salvar">Salvar</string>
+    <string name="deletar">Deletar</string>
+    <string name="editar">Editar</string>
+    <string name="voltar">Voltar</string>
+
+    <!-- Diferenças entre modalidades -->
+    <string name="diferenca_ipsc">IPSC: Pontuação por zonas (A/C/D) ÷ Fator</string>
+    <string name="diferenca_idsc">IDSC: Tempo base + Penalidades em segundos</string>
+    <string name="diferenca_chaveamento">CHAVEAMENTO: Sistema eliminatório para ambos</string>
+
+    <!-- Sistema de Repescagem -->
+    <string name="repescagem_titulo">SISTEMA DE REPESCAGEM</string>
+    <string name="repescagem_subtitulo">Atleta com BYE vs Melhor Perdedor</string>
+    <string name="atleta_com_bye">Atleta com BYE</string>
+    <string name="melhor_perdedor_titulo">MELHOR PERDEDOR</string>
+    <string name="aguardando_repescagem">Aguardando Repescagem</string>
+    <string name="primeira_rodada_completa">1ª Rodada Completa</string>
+    <string name="analisando_perdedores">Analisando perdedores...</string>
+    <string name="confronto_repescagem">CONFRONTO DE REPESCAGEM</string>
+    <string name="numero_impar_atletas">⚠️ ATENÇÃO: Número Ímpar de Atletas</string>
+    <string name="sistema_repescagem_ativo">%d atletas - Sistema de Repescagem Ativo</string>
+    <string name="bye_aguardara_melhor_perdedor">Aguardará para enfrentar o MELHOR PERDEDOR da 1ª rodada</string>
+    <string name="resultados_primeira_rodada">RESULTADOS DA 1ª RODADA</string>
+    <string name="classificados">✅ CLASSIFICADOS:</string>
+    <string name="analise_perdedores">📊 ANÁLISE DOS PERDEDORES:</string>
+    <string name="perdedor_posicao">%dº %s - %s: %s ⭐</string>
+    <string name="melhor_perdedor_identificado">%s é o MELHOR PERDEDOR!</string>
+    <string name="iniciar_confronto">INICIAR CONFRONTO</string>
+
+    <!-- Desenvolvedor (mantido) -->
+    <string name="desenvolvido_por">Este APP foi desenvolvido por:</string>
+    <string name="desenvolvedor_nome">Wellington Barbosa Ribeiro</string>
+    <string name="desenvolvedor_telefone">Telefone: 61 983194237</string>
+</resources>

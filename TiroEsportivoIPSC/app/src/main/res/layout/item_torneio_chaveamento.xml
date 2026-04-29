@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cardTorneio"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="8dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="2dp"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?android:attr/selectableItemBackground">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Nome do Torneio -->
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/textViewNomeTorneio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nome do Torneio"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Data -->
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/textViewDataTorneio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Data: 19/08/2025"
+            android:textSize="14sp"
+            android:textColor="@color/text_secondary"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Participantes -->
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/textViewParticipantes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="8 atletas"
+            android:textSize="14sp"
+            android:textColor="@color/text_secondary"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Chips -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipModalidade"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="IPSC"
+                android:textSize="12sp"
+                android:layout_marginEnd="8dp"/>
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Em Andamento"
+                android:textSize="12sp"
+                android:layout_marginEnd="8dp"/>
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipTipoEliminacao"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Com Repescagem"
+                android:textSize="12sp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

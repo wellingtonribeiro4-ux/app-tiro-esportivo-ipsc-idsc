@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Cores Primárias -->
+    <color name="primary">#1976D2</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="primary_light">#BBDEFB</color>
+    <color name="primary_variant">#3F51B5</color>
+
+    <!-- Cores Secundárias -->
+    <color name="secondary">#FF5722</color>
+    <color name="secondary_dark">#D84315</color>
+    <color name="secondary_light">#FFCCBC</color>
+
+    <!-- Cores de Destaque -->
+    <color name="accent">#FF9800</color>
+    <color name="accent_dark">#F57C00</color>
+    <color name="accent_light">#FFE0B2</color>
+
+    <!-- Cores Laranja (IDSC) -->
+    <color name="orange">#FF9800</color>
+    <color name="orange_dark">#F57C00</color>
+    <color name="orange_light">#FFE0B2</color>
+
+    <!-- Cores de Estado -->
+    <color name="success">#4CAF50</color>
+    <color name="success_dark">#2E7D32</color>
+    <color name="success_light">#C8E6C9</color>
+
+    <color name="danger">#F44336</color>
+    <color name="danger_dark">#C62828</color>
+    <color name="danger_light">#FFCDD2</color>
+
+    <color name="warning">#FFC107</color>
+    <color name="warning_dark">#FF8F00</color>
+    <color name="warning_light">#FFF8E1</color>
+
+    <color name="info">#2196F3</color>
+    <color name="info_dark">#1565C0</color>
+    <color name="info_light">#E3F2FD</color>
+
+    <!-- Cores de Texto -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_disabled">#BDBDBD</color>
+    <color name="text_hint">#9E9E9E</color>
+
+    <!-- Cores de Fundo -->
+    <color name="background_light">#FAFAFA</color>
+    <color name="background_dark">#303030</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F5F5F5</color>
+
+    <!-- Cores do Ranking/Chaveamento -->
+    <color name="gold">#FFD700</color>
+    <color name="gold_light">#FFF8DC</color>
+    <color name="gold_dark">#B8860B</color>
+
+    <color name="silver">#C0C0C0</color>
+    <color name="silver_light">#F5F5F5</color>
+    <color name="silver_dark">#A0A0A0</color>
+
+    <color name="bronze">#CD7F32</color>
+    <color name="bronze_light">#DEB887</color>
+    <color name="bronze_dark">#8B4513</color>
+
+    <!-- Cores Cinza -->
+    <color name="gray">#9E9E9E</color>
+    <color name="gray_light">#E0E0E0</color>
+    <color name="gray_dark">#424242</color>
+
+    <!-- Cores Básicas -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Cores Específicas do Material Design -->
+    <color name="outline">#79747E</color>
+    <color name="outline_variant">#CAC4D0</color>
+    <color name="scrim">#000000</color>
+
+    <!-- Cores de Erro -->
+    <color name="error">#BA1A1A</color>
+    <color name="error_container">#FFDAD6</color>
+    <color name="on_error">#FFFFFF</color>
+    <color name="on_error_container">#410002</color>
+
+</resources>

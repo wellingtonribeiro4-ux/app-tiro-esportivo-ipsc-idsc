@@ -1,0 +1,127 @@
+####item_atleta_pontuacao.xml#####
+
+
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="@drawable/border_light"
+    android:layout_marginBottom="8dp">
+
+    <!-- Dados do Atleta -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="8dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="👤"
+            android:textSize="16sp"
+            android:layout_marginEnd="8dp" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tv_nome_atleta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Nome do Atleta"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_primary" />
+
+            <TextView
+                android:id="@+id/tv_cpf_atleta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="CPF: 000.000.000-00"
+                android:textSize="12sp"
+                android:textColor="@color/text_secondary" />
+
+            <TextView
+                android:id="@+id/tv_telefone_atleta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Tel: (00) 00000-0000"
+                android:textSize="12sp"
+                android:textColor="@color/text_secondary" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Pontuação (se houver) -->
+    <LinearLayout
+        android:id="@+id/layout_pontuacao"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="@color/success_light"
+        android:padding="8dp"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🎯"
+            android:textSize="14sp"
+            android:layout_marginEnd="8dp" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tv_modalidade_pontuacao"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Modalidade"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:textColor="@color/success_dark" />
+
+            <TextView
+                android:id="@+id/tv_detalhes_pontuacao"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Pontos: 0 | Tempo: 0.0s"
+                android:textSize="11sp"
+                android:textColor="@color/success_dark" />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tv_fator_pontuacao"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0.0000"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="@color/success_dark" />
+
+    </LinearLayout>
+
+    <!-- Sem pontuação -->
+    <TextView
+        android:id="@+id/tv_sem_pontuacao"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sem pontuação registrada"
+        android:textSize="12sp"
+        android:textAlignment="center"
+        android:textColor="@color/text_secondary"
+        android:padding="8dp"
+        android:background="@color/warning_light" />
+
+</LinearLayout>

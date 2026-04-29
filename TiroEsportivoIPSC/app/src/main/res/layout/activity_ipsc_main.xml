@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_light"
+    tools:context=".`IPSCMainActivity.kt`">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Título do App -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/titulo_main"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textAlignment="center"
+            android:textColor="@color/primary_dark"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Sistema de Gerenciamento IPSC"
+            android:textSize="14sp"
+            android:textAlignment="center"
+            android:textColor="@color/text_secondary"
+            android:layout_marginBottom="32dp" />
+
+        <!-- Card de Estatísticas -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp"
+            app:cardBackgroundColor="@color/primary_light">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="16dp">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <TextView
+                        android:id="@+id/tv_total_competicoes"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="0"
+                        android:textSize="24sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/primary_dark" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Competições"
+                        android:textSize="12sp"
+                        android:textColor="@color/primary_dark" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <TextView
+                        android:id="@+id/tv_total_atletas"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="0"
+                        android:textSize="24sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/primary_dark" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Atletas"
+                        android:textSize="12sp"
+                        android:textColor="@color/primary_dark" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- 1. Botão Criar Competição -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp">
+
+            <Button
+                android:id="@+id/btn_criar_competicao"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:text="@string/btn_criar_competicao"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:backgroundTint="@color/primary"
+                android:textColor="@color/white"
+                android:layout_margin="4dp"
+                app:cornerRadius="8dp" />
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- 2. Botão Listar Competições -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp">
+
+            <Button
+                android:id="@+id/btn_listar_competicoes"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="📋 LISTAR COMPETIÇÕES"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:backgroundTint="@color/info"
+                android:textColor="@color/white"
+                android:layout_margin="4dp"
+                app:cornerRadius="8dp" />
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- 3. Botão Cadastrar Atleta -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp">
+
+            <Button
+                android:id="@+id/btn_cadastrar_atleta"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:text="@string/btn_cadastrar_atleta"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:backgroundTint="@color/secondary"
+                android:textColor="@color/white"
+                android:layout_margin="4dp"
+                app:cornerRadius="8dp" />
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- 4. Botão Listar Atletas -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp">
+
+            <Button
+                android:id="@+id/btn_listar_atletas"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="👥 LISTAR ATLETAS"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:backgroundTint="@color/info"
+                android:textColor="@color/white"
+                android:layout_margin="4dp"
+                app:cornerRadius="8dp" />
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- 5. Botão Inserir Pontuação -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp">
+
+            <Button
+                android:id="@+id/btn_pontuacao"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:text="@string/btn_pontuacao"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:backgroundTint="@color/accent"
+                android:textColor="@color/white"
+                android:layout_margin="4dp"
+                app:cornerRadius="8dp" />
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- 6. Botão Ver Ranking -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp">
+
+            <Button
+                android:id="@+id/btn_ranking"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:text="@string/btn_ranking"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:backgroundTint="@color/success"
+                android:textColor="@color/white"
+                android:layout_margin="4dp"
+                app:cornerRadius="8dp" />
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- 7. Botão Encerrar Competições -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp"
+            app:cardBackgroundColor="@color/danger_light">
+
+            <Button
+                android:id="@+id/btn_encerrar_competicoes"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="🗑️ ENCERRAR COMPETIÇÕES"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:backgroundTint="@color/danger"
+                android:textColor="@color/white"
+                android:layout_margin="4dp"
+                app:cornerRadius="8dp" />
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Progress Bar -->
+        <ProgressBar
+            android:id="@+id/progress_bar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginBottom="16dp"
+            android:visibility="gone" />
+
+        <!-- Versão -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/versao_app"
+            android:textSize="12sp"
+            android:textAlignment="center"
+            android:textColor="@color/text_secondary" />
+
+    </LinearLayout>
+
+</ScrollView>

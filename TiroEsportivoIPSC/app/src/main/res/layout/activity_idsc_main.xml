@@ -1,0 +1,325 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_light">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Título IDSC -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🛡️ TIRO ESPORTIVO IDSC"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textAlignment="center"
+            android:textColor="@color/secondary_dark"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="International Defensive Shooting Confederation"
+            android:textSize="14sp"
+            android:textAlignment="center"
+            android:textColor="@color/text_secondary"
+            android:layout_marginBottom="32dp" />
+
+        <!-- Card de Estatísticas IDSC -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp"
+            app:cardBackgroundColor="@color/secondary_light">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="16dp">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <TextView
+                        android:id="@+id/tv_total_competicoes_idsc"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="0"
+                        android:textSize="24sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/secondary_dark" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Competições"
+                        android:textSize="12sp"
+                        android:textColor="@color/secondary_dark" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:gravity="center">
+
+                    <TextView
+                        android:id="@+id/tv_total_atletas_idsc"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="0"
+                        android:textSize="24sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/secondary_dark" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Atletas"
+                        android:textSize="12sp"
+                        android:textColor="@color/secondary_dark" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- 1. Botão Criar Competição IDSC -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp">
+
+            <Button
+                android:id="@+id/btn_criar_competicao_idsc"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:text="🏆 CRIAR COMPETIÇÃO IDSC"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:backgroundTint="@color/secondary"
+                android:textColor="@color/white"
+                android:layout_margin="4dp"
+                app:cornerRadius="8dp" />
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- 2. Botão Listar Competições IDSC -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp">
+
+            <Button
+                android:id="@+id/btn_listar_competicoes_idsc"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="📋 LISTAR COMPETIÇÕES IDSC"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:backgroundTint="@color/info"
+                android:textColor="@color/white"
+                android:layout_margin="4dp"
+                app:cornerRadius="8dp" />
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- 3. Botão Cadastrar Atleta IDSC -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp">
+
+            <Button
+                android:id="@+id/btn_cadastrar_atleta_idsc"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:text="👤 CADASTRAR ATLETA IDSC"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:backgroundTint="@color/accent"
+                android:textColor="@color/white"
+                android:layout_margin="4dp"
+                app:cornerRadius="8dp" />
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- 4. Botão Listar Atletas IDSC -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp">
+
+            <Button
+                android:id="@+id/btn_listar_atletas_idsc"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="👥 LISTAR ATLETAS IDSC"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:backgroundTint="@color/info"
+                android:textColor="@color/white"
+                android:layout_margin="4dp"
+                app:cornerRadius="8dp" />
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- 5. Botão Inserir Pontuação IDSC -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp">
+
+            <Button
+                android:id="@+id/btn_pontuacao_idsc"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:text="🎯 INSERIR PONTUAÇÃO IDSC"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:backgroundTint="@color/warning"
+                android:textColor="@color/white"
+                android:layout_margin="4dp"
+                app:cornerRadius="8dp" />
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- 6. Botão Ver Ranking IDSC -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp">
+
+            <Button
+                android:id="@+id/btn_ranking_idsc"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:text="🏅 VER RANKING IDSC"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:backgroundTint="@color/success"
+                android:textColor="@color/white"
+                android:layout_margin="4dp"
+                app:cornerRadius="8dp" />
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Card Informativo IDSC -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="8dp"
+            app:cardElevation="2dp"
+            app:cardBackgroundColor="@color/secondary_light">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="ℹ️ SISTEMA IDSC:"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/secondary_dark"
+                    android:layout_marginBottom="8dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="• Pontuação baseada em TEMPO + PENALIDADES\n• Zonas: 0 (+0s), 2 (+2s), 5 (+5s)\n• Miss: +10s | EP: +4s | Refém: +10s\n• MENOR tempo final vence"
+                    android:textSize="11sp"
+                    android:textColor="@color/secondary_dark"
+                    android:lineSpacingExtra="2dp" />
+
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- 7. Botão Encerrar Competições IDSC -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp"
+            app:cardBackgroundColor="@color/danger_light">
+
+            <Button
+                android:id="@+id/btn_encerrar_competicoes_idsc"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="🗑️ ENCERRAR COMPETIÇÕES IDSC"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:backgroundTint="@color/danger"
+                android:textColor="@color/white"
+                android:layout_margin="4dp"
+                app:cornerRadius="8dp" />
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Progress Bar -->
+        <ProgressBar
+            android:id="@+id/progress_bar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginBottom="16dp"
+            android:visibility="gone" />
+
+        <!-- Botão Voltar -->
+        <Button
+            android:id="@+id/btn_voltar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="VOLTAR AO HUB PRINCIPAL"
+            android:backgroundTint="@color/text_primary"
+            android:textColor="@color/white"
+            app:cornerRadius="8dp" />
+
+        <!-- Versão IDSC -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="IDSC v1.0 - Sistema completo de gerenciamento defensivo"
+            android:textSize="12sp"
+            android:textAlignment="center"
+            android:textColor="@color/text_secondary"
+            android:layout_marginTop="16dp" />
+
+    </LinearLayout>
+
+</ScrollView>
